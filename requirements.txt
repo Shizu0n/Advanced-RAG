@@ -14,3 +14,5 @@ python-dotenv==1.2.2
 requests==2.33.1
 datasets==4.8.5
 ragas==0.2.5
+# nltk 3.10.3 adds pathsec, which refuses the hardlinked stopwords file llama-index ships, breaking index builds on Streamlit Cloud.
+nltk<3.10.3

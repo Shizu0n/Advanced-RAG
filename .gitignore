@@ -6,13 +6,13 @@ chroma_db/
 graphify-out/
 data/
 *.jsonl
-CLAUDE.md
 AGENTS.md
 FLOWS.md
 ROADMAP.md
 HANDOFF.md
 ERRORS.md
 .gstack/
-.claude/
+.claude/*
+!.claude/settings.json
 docs/
 .playwright-mcp/    
